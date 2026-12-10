@@ -2,7 +2,7 @@
 title: "Taide muuttuu palvelukokemukseksi"
 date: 2026-12-10
 description: "Aikamme on tuonut meidät jälleen kysymyksen äärelle: mitä taide merkitsee ihmiselle? Tällä kertaa kysymys on hyvin konkreettinen."
-
+---
 
 Spotify on kertonut, että se suunnittelee Premium-käyttäjille erillistä maksullista tekoälypalvelua, jolla kuuntelija voi itse muokata haluamansa kappaleen johonkin toiseen genreen. Ajattele, mikä mahdollisuus! RHCP ja Scar Tissue. Hmmmm, olisko ehkä… joo, thrashmetallia! No laitetaas tosta tää raita generoitavaksi, odotellaan hetki ja noin. Kliimaksi. Lähes orgastinen tunne valtaa, kun tutut sanat ja melodia porautuu aivan uudessa muodossa tärykalvoihin ja ne suorastaan janoavat tätä lisää. Hmmm. Seuraavaksi ehkä Hotel California ja pop! Tämä on menoa!
 

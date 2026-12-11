@@ -17,12 +17,14 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("esseet", (collectionApi) => {
     return collectionApi
       .getFilteredByTag("essee")
+      .concat(collectionApi.getFilteredByTag("kolumni"))
       .sort((a, b) => b.date - a.date);
   });
 
   eleventyConfig.addCollection("uusimmatEsseet", (collectionApi) => {
     return collectionApi
       .getFilteredByTag("essee")
+      .concat(collectionApi.getFilteredByTag("kolumni"))
       .sort((a, b) => b.date - a.date)
       .slice(0, 5);
   });

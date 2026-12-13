@@ -8,10 +8,6 @@
   <title>{% if title %}{{ title }} — {% endif %}{{ site.name }}</title>
   <link rel="stylesheet" href="/assets/style.css?v=weather-kuopio">
   <link rel="alternate" type="application/rss+xml" title="VAIMEA RSS" href="/feed.xml">
-  {% if site.umamiWebsiteId %}
-  <script defer src="/assets/analytics.js"
-    data-website-id="{{ site.umamiWebsiteId | escape }}"></script>
-  {% endif %}
 </head>
 <body>
   <div class="shell">

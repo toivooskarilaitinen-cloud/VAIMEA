@@ -6,9 +6,9 @@
   <meta name="color-scheme" content="dark">
   <meta name="description" content="{{ description or site.description }}">
   <title>{% if title %}{{ title }} — {% endif %}{{ site.name }}</title>
-  <link rel="stylesheet" href="/assets/style.css?v=weather-kuopio">
+  <link rel="stylesheet" href="/assets/style.css?v=consent-1">
   <link rel="alternate" type="application/rss+xml" title="VAIMEA RSS" href="/feed.xml">
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="07b7516f-adb5-41b2-96af-778e187bc5cb"></script>
+  <script defer src="/assets/consent.js?v=1"></script>
 </head>
 <body>
   <div class="shell">
@@ -35,9 +35,18 @@
     </main>
 
     <footer class="site-footer">
-      <span>VAIMEA &nbsp; <a href="/tietosuoja/">[ tietosuoja ]</a></span>
+      <span>VAIMEA &nbsp; <a href="/tietosuoja/">[ tietosuoja ]</a> &nbsp; <button class="footer-link" type="button" data-analytics-settings>[ analytiikka ]</button></span>
       <span>tapa nähdä maailma</span>
     </footer>
+
+    <section class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
+      <h2 id="analytics-consent-title" tabindex="-1">Evästeetön analytiikka</h2>
+      <p>VAIMEA käyttää Umamia sivulatausten mittaamiseen. Seuranta käynnistyy vain, jos hyväksyt sen. <a href="/tietosuoja/">Tietosuoja</a></p>
+      <div class="analytics-consent__actions">
+        <button type="button" data-analytics-choice="accept">Hyväksyn</button>
+        <button type="button" data-analytics-choice="decline">Kieltäydyn</button>
+      </div>
+    </section>
   </div>
   <script>
     (() => {

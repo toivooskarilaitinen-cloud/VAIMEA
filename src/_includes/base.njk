@@ -2,6 +2,7 @@
 <html lang="fi">
 <head>
   <meta charset="utf-8">
+  <meta name="vaimea-page" content="{{ page.url | urlencode }}">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="description" content="{{ description or site.description }}">
@@ -34,7 +35,7 @@
     </main>
 
     <footer class="site-footer">
-      <span>VAIMEA</span>
+      <span>VAIMEA &nbsp; <a href="/tietosuoja/">[ tietosuoja ]</a></span>
       <span>tapa nähdä maailma</span>
     </footer>
   </div>
@@ -63,7 +64,7 @@
       const updateWeather = async () => {
         const target = document.getElementById("site-weather");
         try {
-          const response = await fetch(weatherUrl);
+          const response = await fetch(weatherUrl, { credentials: "omit", referrerPolicy: "no-referrer" });
           if(!response.ok) throw new Error(String(response.status));
           const current = (await response.json()).current;
           target.textContent = `KUOPIO ${Math.round(current.temperature_2m)} °C · ${label(current.weather_code,current.is_day === 1).toUpperCase()}`;

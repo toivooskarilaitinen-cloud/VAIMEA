@@ -16,7 +16,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "vaimea-lataukset"
+      "database_name": "vaimea-lataukset",
+      "database_id": "2a0dd0d7-050a-42a5-be70-de3571fd461b"
     }
   ]
 }

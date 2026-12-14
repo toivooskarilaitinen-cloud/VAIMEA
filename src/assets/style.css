@@ -477,3 +477,21 @@ nav { display: flex; gap: 18px; }
 }
 
 .lede--italic { font-style: italic; }
+
+.media-contact {
+  display: grid;
+  gap: 5px;
+  margin-top: 72px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .9rem;
+}
+.media-contact strong {
+  color: var(--fg);
+  font-weight: 700;
+}
+.media-contact a {
+  width: max-content;
+  color: var(--fg);
+}

@@ -2,6 +2,7 @@
 title: "Koneiden vallankumous."
 date: 2026-08-03
 description: "Tarvitsemme sosiaalista kitkaa."
+category: Politiikka
 ---
 
 Huomaan aika ajoin kuinka huumaavaa täysin kitkaton ajatuksenvaihto tekoälyn kanssa on. Tuosta keskustelusta puuttuu yksi olennainen elementti, joka tekee ihmisten välisistä keskuisteluista erityisiä. Sosiaalinen kitka, joka jättää tunnejäljen.

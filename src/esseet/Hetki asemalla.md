@@ -2,6 +2,7 @@
 title: "Hetki asemalla"
 date: 2026-09-18
 description: "Muistojen synty."
+category: Urheilu
 ---
 Varkauden juna-ja linja-autoasemalla on elämässäni outo, mutta todella merkittävä vaikutus. Olen tuolla pahaisella harmaalla asemalla nuoruudessani junia odottanut todella, todella monta monituista ja omituista tuntia. Itseasiassa karkeasti ja varovaisesti laskettuna noin 225 tuntia eli hieman yli yhdeksän vuorokautta. 
 

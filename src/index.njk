@@ -9,15 +9,59 @@ title: ""
     <a href="/arkisto/">arkisto →</a>
   </div>
 
-  <ol class="essay-list">
+  {% set leadPost = collections.uusimmatEsseet[0] %}
+  {% if leadPost %}
+  <article class="lead-story">
+    <a href="{{ leadPost.url }}">
+      <div class="lead-story__meta">
+        <span class="story-topic">{{ leadPost.data.category or "Kulttuuri" }}</span>
+        <span>{{ leadPost.date | dateFi }}</span>
+      </div>
+      <div class="lead-story__copy">
+        <h2>{{ leadPost.data.title }}</h2>
+        {% if leadPost.data.description %}<p>{{ leadPost.data.description }}</p>{% endif %}
+      </div>
+      <span class="lead-story__arrow" aria-hidden="true">→</span>
+    </a>
+  </article>
+  {% endif %}
+
+  <ol class="story-list story-list--latest">
   {% for post in collections.uusimmatEsseet %}
+    {% if not loop.first %}
     <li>
       <a href="{{ post.url }}">
-        <span class="essay-date">{{ post.date | dateFi }}</span>
-        <span class="essay-title">{{ post.data.title }}</span>
-        <span class="essay-arrow">→</span>
+        <span class="story-topic">{{ post.data.category or "Kulttuuri" }}</span>
+        <span class="story-date">{{ post.date | dateFi }}</span>
+        <span class="story-title">{{ post.data.title }}</span>
+        <span class="story-arrow" aria-hidden="true">→</span>
       </a>
     </li>
+    {% endif %}
   {% endfor %}
   </ol>
+</section>
+
+<section class="topics" aria-labelledby="topics-title">
+  <div class="section-head">
+    <h2 id="topics-title">&gt; aiheet</h2>
+  </div>
+  <div class="topic-grid">
+    <article class="topic-card">
+      <h3>Urheilu</h3>
+      <p>Pelit, ihmiset ja omistaminen.</p>
+    </article>
+    <article class="topic-card">
+      <h3>Talous</h3>
+      <p>Raha, yritykset ja omistajuus.</p>
+    </article>
+    <article class="topic-card">
+      <h3>Politiikka</h3>
+      <p>Valta, päätökset ja yhteiskunta.</p>
+    </article>
+    <article class="topic-card">
+      <h3>Kulttuuri</h3>
+      <p>Taide, media ja ihmisyys.</p>
+    </article>
+  </div>
 </section>

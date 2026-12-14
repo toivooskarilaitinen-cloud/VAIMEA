@@ -2,6 +2,7 @@
 title: "Kirje vuosisadan taakse"
 date: 2026-04-13
 description: "Yöllinen turhautuminen"
+category: Politiikka
 ---
 
         Hei! Täällä kirjoittaa sinun lapsenlapsesi kolmannessa polvessa. Ajattelin näin unettomana yönä purkaa tajunnanvirtaani hieman ja olet tässä kohti ehkä ainoa järkevä kuuntelija vuodatuksilleni. En oikeastaan muuta kaipaa kuin kuuntelijaa ja sellaiset ovat tänä päivänä harvassa. En oikein tiedä mistä aloittaa ja varoitan, tämä tulee olemaan suoranainen oksennus asioita jotka askarruttavat, mutta sinulla riittää varmasti ymmärrystä ja aikaa kuunnella.

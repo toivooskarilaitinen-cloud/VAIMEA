@@ -1,4 +1,5 @@
 {
   "layout": "essee.njk",
-  "tags": ["essee"]
+  "tags": ["essee"],
+  "category": "Kulttuuri"
 }

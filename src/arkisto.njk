@@ -8,13 +8,14 @@ permalink: /arkisto/index.html
   <h1>Arkisto</h1>
 </header>
 
-<ol class="essay-list essay-list--full">
+<ol class="story-list story-list--archive">
 {% for post in collections.esseet %}
   <li>
     <a href="{{ post.url }}">
-      <span class="essay-date">{{ post.date | dateFi }}</span>
-      <span class="essay-title">{{ post.data.title }}</span>
-      <span class="essay-arrow">→</span>
+      <span class="story-topic">{{ post.data.category or "Kulttuuri" }}</span>
+      <span class="story-date">{{ post.date | dateFi }}</span>
+      <span class="story-title">{{ post.data.title }}</span>
+      <span class="story-arrow" aria-hidden="true">→</span>
     </a>
   </li>
 {% endfor %}

@@ -2,6 +2,7 @@
 title: "Ketola-ilmiö"
 date: 2026-12-11
 description: "Ossi Ketola näyttelee pientä roolia suuressa kokonaisuudessa."
+category: Politiikka
 layout: essee.njk
 genre: Kolumni
 tags: [kolumni]

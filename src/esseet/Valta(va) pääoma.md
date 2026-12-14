@@ -2,6 +2,7 @@
 title: "Valta(va) pääoma"
 date: 2026-08-19
 description: "Kenelle valta kuuluu tulevaisuudessa?"
+category: Talous
 ---
 
 “Molemmissa järjestelmissä on riski, että valta keskittyy pienelle ihmisryhmälle, mutta syyt ja seuraukset vaihtelevat. Kapitalismissa keskittyminen voi tapahtua taloudellisten voimavarojen kautta, kun taas kommunismissa se voi johtua valtion kontrollista ja autoritaarisista käytännöistä”

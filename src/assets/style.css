@@ -475,3 +475,4 @@ nav { display: flex; gap: 18px; }
   }
   .topic-card:last-child { border-bottom: 0; }
 }
+\n.lede--italic { font-style: italic; }\n

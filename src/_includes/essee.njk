@@ -5,7 +5,7 @@ layout: base.njk
   <header class="essay-header">
     <p class="eyebrow">{{ (category or "Kulttuuri") | upper }} // {{ (genre or "Essee") | upper }} // {{ page.date | dateFi }}</p>
     <h1>{{ title }}</h1>
-    {% if description %}<p class="lede">{{ description }}</p>{% endif %}
+    {% if description %}<p class="lede{% if descriptionItalic %} lede--italic{% endif %}">{{ description }}</p>{% endif %}
   </header>
 
   <div class="essay-body">

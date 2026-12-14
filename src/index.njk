@@ -19,7 +19,7 @@ title: ""
       </div>
       <div class="lead-story__copy">
         <h2>{{ leadPost.data.title }}</h2>
-        {% if leadPost.data.description %}<p>{{ leadPost.data.description }}</p>{% endif %}
+        {% if leadPost.data.description %}<p{% if leadPost.data.descriptionItalic %} class="lede--italic"{% endif %}>{{ leadPost.data.description }}</p>{% endif %}
       </div>
       <span class="lead-story__arrow" aria-hidden="true">→</span>
     </a>

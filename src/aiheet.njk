@@ -1,0 +1,30 @@
+---
+layout: base.njk
+pagination:
+  data: site.topics
+  size: 1
+  alias: topic
+permalink: "/aiheet/{{ topic.slug }}/index.html"
+eleventyComputed:
+  title: "{{ topic.name }}"
+  description: "{{ topic.description }}"
+---
+<header class="page-header topic-page-header">
+  <p class="eyebrow">AIHE // {{ topic.name | upper }}</p>
+  <h1>{{ topic.name }}</h1>
+  <p class="page-lede">{{ topic.description }}</p>
+</header>
+
+{% set posts = collections.esseet | categoryPosts(topic.name) %}
+<ol class="story-list story-list--archive">
+{% for post in posts %}
+  <li>
+    <a href="{{ post.url }}">
+      <span class="story-topic">{{ post.data.category or "Kulttuuri" }}</span>
+      <span class="story-date">{{ post.date | dateFi }}</span>
+      <span class="story-title">{{ post.data.title }}</span>
+      <span class="story-arrow" aria-hidden="true">→</span>
+    </a>
+  </li>
+{% endfor %}
+</ol>

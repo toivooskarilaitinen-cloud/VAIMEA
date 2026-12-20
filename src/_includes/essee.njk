@@ -1,14 +1,33 @@
 ---
 layout: base.njk
+contentType: article
 ---
 <article class="essay">
   <header class="essay-header">
-    <p class="eyebrow">{{ (category or "Kulttuuri") | upper }} // {{ (genre or "Essee") | upper }} // {{ page.date | dateFi }}</p>
+    <p class="eyebrow">{{ (category or "Kulttuuri") | upper }} // {{ (genre or "Essee") | upper }} // {{ page.date | dateFi }} // {{ content | readingTime }} MIN</p>
     <h1>{{ title }}</h1>
     {% if description %}<p class="lede{% if descriptionItalic %} lede--italic{% endif %}">{{ description }}</p>{% endif %}
+    <p class="essay-byline">{{ site.author }}</p>
   </header>
 
   <div class="essay-body">
     {{ content | safe }}
   </div>
+
+  {% set recommendation = collections.esseet | recommendedPost(page.url, category) %}
+  <footer class="essay-end">
+    {% if recommendation %}
+    <section class="next-story" aria-labelledby="next-story-label">
+      <p class="next-story__label" id="next-story-label">Seuraavaksi</p>
+      <a href="{{ recommendation.url }}">
+        <div>
+          <h2>{{ recommendation.data.title }}</h2>
+          {% if recommendation.data.description %}<p>{{ recommendation.data.description }}</p>{% endif %}
+        </div>
+        <span aria-hidden="true">→</span>
+      </a>
+    </section>
+    {% endif %}
+    <a class="all-stories" href="/arkisto/">Kaikki tekstit →</a>
+  </footer>
 </article>

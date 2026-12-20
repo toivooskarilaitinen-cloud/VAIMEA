@@ -3,6 +3,31 @@
   "tagline": "ajatuksia // ihmisiä // vapaa tila",
   "description": "VAIMEA — tapa nähdä maailma.",
   "language": "fi",
-  "author": "VAIMEA",
-  "url": "https://vaimeatapa.fi"
+  "author": "Toivo-Oskari Laitinen",
+  "authorRole": "Kirjoittaja ja julkaisija",
+  "email": "vaimea@vaimeatapa.fi",
+  "url": "https://vaimeatapa.fi",
+  "socialImage": "/assets/og-default.png",
+  "topics": [
+    {
+      "name": "Urheilu",
+      "slug": "urheilu",
+      "description": "Jotain muutakin kuin lopputulos."
+    },
+    {
+      "name": "Talous",
+      "slug": "talous",
+      "description": "Numerot ovat ihmisten tekemiä."
+    },
+    {
+      "name": "Politiikka",
+      "slug": "politiikka",
+      "description": "Valta näkyy parhaiten seurauksissaan."
+    },
+    {
+      "name": "Kulttuuri",
+      "slug": "kulttuuri",
+      "description": "Inhimillistä ja kuuluu ihmiselle."
+    }
+  ]
 }

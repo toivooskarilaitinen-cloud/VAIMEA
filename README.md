@@ -5,7 +5,7 @@ Kevyt staattinen esseesivusto. Ei tietokantaa, ei CMS:ää, ei pakollista JavaSc
 ## Uuden esseen lisääminen
 
 1. Kopioi `ESSAY_TEMPLATE.md` kansioon `src/esseet/`.
-2. Nimeä tiedosto esimerkiksi `oma-esseeni.md`.
+2. Nimeä tiedosto esimerkiksi `oma-esseeni.md`. Käytä pienaakkosia ja yhdysmerkkejä, jotta uuden tekstin verkko-osoitteesta tulee siisti.
 3. Muokkaa alun kolmea kenttää:
 
 ```yaml

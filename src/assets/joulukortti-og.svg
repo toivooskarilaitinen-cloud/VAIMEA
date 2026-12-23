@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">On joulu. — VAIMEA</title>
+  <desc id="desc">Tumma talviyö, harva lumisade ja VAIMEAn joulukortin otsikko.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1722"/>
+      <stop offset="1" stop-color="#03070b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="84%" r="24%">
+      <stop offset="0" stop-color="#e8c98d" stop-opacity=".28"/>
+      <stop offset=".12" stop-color="#e8c98d" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#e8c98d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#night)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g fill="#f5f4ee">
+    <circle cx="112" cy="94" r="2" opacity=".38"/>
+    <circle cx="238" cy="175" r="1.5" opacity=".5"/>
+    <circle cx="354" cy="74" r="2.5" opacity=".24"/>
+    <circle cx="466" cy="225" r="1.5" opacity=".42"/>
+    <circle cx="565" cy="123" r="2" opacity=".3"/>
+    <circle cx="692" cy="186" r="1.5" opacity=".5"/>
+    <circle cx="815" cy="91" r="2.5" opacity=".2"/>
+    <circle cx="930" cy="209" r="2" opacity=".36"/>
+    <circle cx="1080" cy="118" r="1.5" opacity=".48"/>
+    <circle cx="175" cy="396" r="1.5" opacity=".28"/>
+    <circle cx="1018" cy="372" r="2" opacity=".34"/>
+  </g>
+  <circle cx="987" cy="508" r="4" fill="#e8c98d"/>
+  <circle cx="987" cy="508" r="16" fill="#e8c98d" opacity=".08"/>
+  <text x="600" y="250" fill="#f5f4ee" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="7" text-anchor="middle">VAIMEA</text>
+  <text x="600" y="355" fill="#f5f4ee" font-family="Arial, sans-serif" font-size="76" letter-spacing="-3" text-anchor="middle">On joulu.</text>
+  <text x="600" y="408" fill="#aeb5b7" font-family="Arial, sans-serif" font-size="15" letter-spacing="4" text-anchor="middle">JOULUKORTTI 2026</text>
+</svg>

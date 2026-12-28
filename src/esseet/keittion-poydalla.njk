@@ -1,58 +1,26 @@
-<!doctype html>
-<html lang="fi">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
-<meta name="theme-color" content="#050505">
-<title>Keittiön pöydällä — VAIMEA</title>
-<link rel="stylesheet" href="../style.css">
-<style>
-body{background:#050505;color:#f2f2ed;font-family:"IBM Plex Sans",sans-serif}
-header,article>p,h2,footer{width:min(720px,88%);margin-inline:auto}
-header,footer{display:flex;align-items:center;justify-content:space-between;padding:1.55rem 0;font-size:.75rem;letter-spacing:.1em;color:var(--muted)}
-header{border-bottom:1px solid var(--line)}
-header a,footer a{color:var(--fg);font-weight:700;font-size:1.15rem;letter-spacing:-.04em}
-h1{font-size:clamp(2rem,7.6vw,4.7rem);line-height:1.1;letter-spacing:-.052em;width:min(720px,88%);margin:clamp(3.5rem,10vh,8rem) auto 3rem;text-wrap:balance}
-article>p,h2{font-size:clamp(1.075rem,1.6vw,1.2rem);line-height:1.75;font-weight:400;margin-block:0 1.4em}
-h2{margin-block:3.5em 1.3em}
-figure{height:118vh;height:118svh;clip-path:inset(0);margin:clamp(3rem,10vh,8rem) 0;background:#050505}
-figure>div{position:fixed;inset:0;display:grid;place-items:center}
-img,video{position:absolute;width:100%;height:100%;object-fit:cover}
-.kevat img{object-position:9% 62%}
-.kesa img{object-position:56% 33%;max-width:112vh}
-.syksy img{object-position:46% top;max-width:122vh}
-.poyta img{object-position:90% 20%;max-width:220vh}
-video{object-position:center 48%;max-width:138vh}
-button{position:absolute;bottom:5%;right:5%;background:#050505b8;color:white;border:1px solid #fff7;border-radius:50%;width:44px;height:44px;cursor:pointer;font:14px sans-serif}
-@media(max-aspect-ratio: 1/1){
-.poyta{height:105svh}
-.poyta img{height:91vw;object-fit:cover}
-}
-figure+p{margin-top:0;margin-bottom:20vh}
-footer{border-top:1px solid var(--line)}
-@media(prefers-reduced-motion:reduce){
-figure{height:auto;clip-path:none}
-figure>div{position:relative}
-figure img,figure video,.poyta img{position:static;height:auto;max-height:100svh;object-fit:contain}
-}
-</style>
-</head>
-<body>
-<header><a href="/">VAIMEA</a><span>ESIKATSELU</span></header>
-<main><article>
-<h1>Keittiön pöydällä</h1>
+---
+title: "Keittiön pöydällä"
+description: "Haikeuden kaltainen lohtu"
+category: "Kulttuuri"
+genre: "Essee"
+date: 2026-12-28
+layout: essee.njk
+visualAssets: "/assets/keittion-poydalla-7f38c962/"
+unlistedPreview: true
+eleventyExcludeFromCollections: true
+permalink: "/assets/keittion-poydalla-7f38c962/index.html"
+---
 <p>Keittiön pöydällä kynttilän liekki lepattaa. Äiti nukuttaa huoneessa poikiaan. Välillä sieltä kuuluu pauke, kun pieni kämmen paukuttaa pinnasängyn päätyä. Levottomuus on jäänyt noihin pieniin käsiin päivän leikkien jäljiltä. Äiti silittää hellästi pienen pojan ohimoa ja hyräilee. Pauke lakkaa ja levollisuus laskeutuu. Hetkeksi, ennen kuin lopulta uni saavuttaa.</p>
 
 <p>Unenomaiseen vaivun itsekin, kun kynttilän pehmeää liekkiä tuijotan ja vajoan menneeseen vuoteen.</p>
 
-<figure class="liekki"><div><video muted playsinline loop preload="none" poster="liekki.webp" src="liekki.mp4" aria-label="Kynttilän liekki lepattaa keittiön pöydällä."></video><button type="button" aria-label="Toista video">▶</button></div></figure>
+<figure class="liekki"><div><video muted playsinline loop preload="none" poster="{{ visualAssets }}liekki.webp" src="{{ visualAssets }}liekki.mp4" aria-label="Kynttilän liekki lepattaa keittiön pöydällä."></video><button type="button" aria-label="Toista video">▶</button></div></figure>
 
 <h2><i>Kevät</i></h2>
 
 <p>Riemunkiljahdukset kuuluvat varmasti naapuriin asti, kun olen patjasta ja kiipeilypalikoista kasannut pienen liukumäen sohvalta lattialle. Sitä voi pyöriä alas, sen voi laskea mahaltaan tai sitten, jos uskaltaa, sen voi myös laskea mopolla! Päivät vierivät ja valon aika pitenee koko ajan. Uuden elon tuoksu huumaa, kun lähden poikien kanssa vaunulenkille. Vesitipat putoilevat iloisesti räystäältä ja sulamisvedet säkenöivät heleästi auringonvalossa. Askel on kepeä. On kevät! Illalla ajan toimistolle kirjoittamaan. Illat vielä pimenevät, mutta pimeys ei ole samanlaista kuin syksyllä. Siinä on jotain Välimeren kaltaista pehmeyttä. Taivas sinertää, tähtiä näkyy yksittäisinä ja kuunsirppi on terävä kuin vasta teroitettu viikate kesän niittoja varten. Vedän syvään henkeä ja mietin: ”Keväällä on luonto ihmisen rytmissä.”</p>
 
-<figure class="kevat"><div><img src="kevat.webp" alt="Kuunsirppi ja katulamppu kaupungin kattojen yllä."></div></figure>
+<figure class="kevat"><div><img src="{{ visualAssets }}kevat.webp" alt="Kuunsirppi ja katulamppu kaupungin kattojen yllä."></div></figure>
 
 <h2><i>Kesä</i></h2>
 
@@ -62,7 +30,7 @@ figure img,figure video,.poyta img{position:static;height:auto;max-height:100svh
 
 <p>Saavun kentälle, ja pelikaverini on jo lämmittelemässä. Astun häkkiin ja unohdan kaiken. Kaikki on hyvin.</p>
 
-<figure class="kesa"><div><img src="kesa.webp" alt="Tennismaila ja pallo kentällä ilta-auringon piirtämissä varjoissa."></div></figure>
+<figure class="kesa"><div><img src="{{ visualAssets }}kesa.webp" alt="Tennismaila ja pallo kentällä ilta-auringon piirtämissä varjoissa."></div></figure>
 
 <h2><i>Syksy</i></h2>
 
@@ -70,7 +38,7 @@ figure img,figure video,.poyta img{position:static;height:auto;max-height:100svh
 
 <p>Kuski ilmoittaa, että bussin vaihdelaatikossa on vikaa. Hän ei ole vielä varma, että pääsemmekö juuri tällä autolla jatkamaan matkaa. Laitan isälle viestiä, että olemme myöhässä, ja informoin, kun pääsemme liikenteeseen. Noin kymmenen minuutin kuluttua pääsemme matkaan ja lopulta saavumme Varkauden matkakeskukselle sen kymmenen minuuttia myöhässä. Joudun vielä noin vartin isää ja velipoikaa asemalla odottelemaan. On melko symbolista, että istun ja odottelen juuri Varkauden juna-asemalla kyytiä tällaisessa kohtaa elämääni. Olen eräänlaisessa solmukohdassa. Niin omassa elämässäni kuin fyysisesti. Minua on aina kiehtonut nämä fyysisen maailman solmukohdat, kuten juna-asemat, lentokentät, huoltoasemat ja vaikkapa kahvilat. Ihmiset tulevat ja menevät. Hyvästelevät ja kohtaavat. Nämä ovat ajallisesti hyvin kerrostuneita. Rakentelen niistä mielessäni aina tuhansia erilaisia tarinoita tulleista ja menneistä ihmisistä. Se luo minuun haikeuden kaltaista lohtua. Herään ajatuksistani, kun kuulen Sprinterin V8-moottorin murinan ja näen isän ja velipojan kaartavan matkakeskuksen pihaan. Hyppään kyytiin.</p>
 
-<figure class="syksy"><div><img src="syksy.webp" alt="Kuulosuojaimiin pukeutunut mies ja moottorisaha klapikasan edessä."></div></figure>
+<figure class="syksy"><div><img src="{{ visualAssets }}syksy.webp" alt="Kuulosuojaimiin pukeutunut mies ja moottorisaha klapikasan edessä."></div></figure>
 
 <h2><i>Talvi</i></h2>
 
@@ -86,26 +54,6 @@ figure img,figure video,.poyta img{position:static;height:auto;max-height:100svh
 
 <p>Olen löytänyt kirjoittamisen. Kiitän menneestä vuodesta. Otan tulevan vuoden kynä terävänä vastaan.</p>
 
-<figure class="poyta"><div><img src="poyta.webp" alt="Kynttilä palaa tietokoneen vieressä. Näytöllä lukee Keittiön pöydällä."></div></figure>
+<figure class="poyta"><div><img src="{{ visualAssets }}poyta.webp" alt="Kynttilä palaa tietokoneen vieressä. Näytöllä lukee Keittiön pöydällä."></div></figure>
 
 <p>Kiuas napsahtelee kuumuuttaan sen merkiksi, että sauna on valmis. Hymyillen, kuin itseäni toistaen, vilkaisen kynttilään ja lähden saunaan.</p>
-</article></main>
-<footer><a href="/">VAIMEA</a><a href="#" aria-label="Takaisin alkuun">↑</a></footer>
-<script>
-const v=document.querySelector('video'), btn=document.querySelector('button'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
-let enabled=!reduce.matches, visible=false;
-function sync(){
- if(visible && enabled && !document.hidden) v.play().catch(()=>{});
- else v.pause();
-}
-function state(){
- btn.textContent=v.paused?'▶':'Ⅱ';
- btn.setAttribute('aria-label',v.paused?'Toista video':'Pysäytä video');
-}
-v.onplay=v.onpause=state;
-btn.onclick=()=>{enabled=v.paused;sync()};
-reduce.onchange=()=>{enabled=!reduce.matches;sync()};
-document.addEventListener('visibilitychange',sync);
-new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(v.closest('figure'));
-</script>
-</body></html>

@@ -321,7 +321,25 @@ nav a[aria-current="page"] {
   font-size: .7rem;
   text-transform: uppercase;
 }
-.site-footer span:last-child { text-align: right; }
+.site-footer__end,
+.site-footer__social {
+  display: flex;
+  align-items: center;
+}
+.site-footer__end {
+  justify-content: flex-end;
+  gap: 12px;
+}
+.site-footer__social { gap: 4px; }
+.site-footer__social a {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+}
+.site-footer__social a:hover,
+.site-footer__social a:focus-visible { color: var(--fg); }
+.site-footer__social svg { width: 15px; height: 15px; }
 
 @media (max-width: 760px) {
   .shell { width: min(calc(100% - 28px), var(--max)); }
@@ -331,7 +349,7 @@ nav a[aria-current="page"] {
   .essay-date { grid-column: 1 / -1; }
   .book-list .book-author { grid-column: 1 / -1; }
   .site-footer { grid-template-columns: 1fr; padding: 28px 0; }
-  .site-footer span:last-child { text-align: left; }
+  .site-footer__end { justify-content: space-between; }
   .essay { padding-top: 72px; }
 }
 

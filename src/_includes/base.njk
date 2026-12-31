@@ -20,7 +20,7 @@
   <title>{{ metaTitle | escape }}</title>
   <link rel="canonical" href="{{ canonicalUrl | escape }}">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=editorial-2">
+  <link rel="stylesheet" href="/assets/style.css?v=editorial-3">
   {% if visualAssets %}
   <link rel="stylesheet" href="{{ visualAssets }}essee.css">
   <script defer src="{{ visualAssets }}essee.js"></script>
@@ -113,7 +113,23 @@
 
     <footer class="site-footer">
       <span>VAIMEA &nbsp; <a href="/feed.xml">[ rss ]</a> &nbsp; <a href="/tietosuoja/">[ tietosuoja ]</a> &nbsp; <button class="footer-link" type="button" data-analytics-settings>[ analytiikka ]</button> &nbsp; <a href="/tekoaly/"{% if page.url == "/tekoaly/" %} aria-current="page"{% endif %}>[ tekoäly ]</a></span>
-      <span>tapa nähdä maailma</span>
+      <div class="site-footer__end">
+        <span>tapa nähdä maailma</span>
+        <div class="site-footer__social">
+          <a href="https://www.instagram.com/vaimeatapa?gwpx=a2xuNWlkM3Rldmlk&amp;utm_source=qr" aria-label="VAIMEA Instagramissa">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="https://x.com/VAIMEAtapa" aria-label="VAIMEA X:ssä">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.83L0 1.154h7.594l5.243 6.932 6.064-6.933Zm-1.29 19.49h2.039L6.488 3.24H4.3Z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
     </footer>
 
     <section class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>

@@ -4,7 +4,7 @@ contentType: article
 ---
 <article class="essay">
   <header class="essay-header">
-    <p class="eyebrow">{{ (category or "Kulttuuri") | upper }} // {{ (genre or "Essee") | upper }} // {{ page.date | dateFi }} // {{ content | readingTime }} MIN</p>
+    <p class="eyebrow">{% if sarkaNumber %}<a href="/sarka/">{{ {sarkaNumber: sarkaNumber} | storyTopic }}</a>{% else %}{{ (category or "Kulttuuri") | upper }}{% endif %} // {{ (genre or "Essee") | upper }} // {{ page.date | dateFi }} // {{ content | readingTime }} MIN</p>
     <h1>{{ title }}</h1>
     {% if description %}<p class="lede{% if descriptionItalic %} lede--italic{% endif %}">{{ description }}</p>{% endif %}
     <p class="essay-byline">{{ site.author }}</p>
@@ -16,7 +16,20 @@ contentType: article
 
   {% set recommendation = collections.esseet | recommendedPost(page.url, category) %}
   <footer class="essay-end">
-    {% if recommendation %}
+    {% if sarkaNumber %}
+    {% set neighbors = collections.sarka | sarkaNavigation(page.url) %}
+    {% if neighbors.previous or neighbors.next %}
+    <nav class="sarka-navigation" aria-label="Sarkan osat">
+      {% if neighbors.previous %}
+      <a href="{{ neighbors.previous.url }}"><span class="next-story__label">← Edellinen osa</span><span>{{ neighbors.previous.data.title }}</span></a>
+      {% endif %}
+      {% if neighbors.next %}
+      <a href="{{ neighbors.next.url }}"><span class="next-story__label">Seuraava osa →</span><span>{{ neighbors.next.data.title }}</span></a>
+      {% endif %}
+    </nav>
+    {% endif %}
+    <a class="all-stories" href="/sarka/">Kaikki Sarkan osat →</a>
+    {% elif recommendation %}
     <section class="next-story" aria-labelledby="next-story-label">
       <p class="next-story__label" id="next-story-label">Seuraavaksi</p>
       <a href="{{ recommendation.url }}">
@@ -28,6 +41,6 @@ contentType: article
       </a>
     </section>
     {% endif %}
-    <a class="all-stories" href="/arkisto/">Kaikki tekstit →</a>
+    {% if not sarkaNumber %}<a class="all-stories" href="/arkisto/">Kaikki tekstit →</a>{% endif %}
   </footer>
 </article>

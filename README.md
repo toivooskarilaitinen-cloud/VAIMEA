@@ -21,6 +21,14 @@ description: "Lyhyt kuvaus."
 
 Siinä kaikki.
 
+## Sarkan uuden osan lisääminen
+
+Lisää tavallisen esseen front matteriin `sarkaNumber: 1` (seuraavissa osissa 2, 3 jne.).
+Pidä numero yksilöllisenä. Julkaisu näkyy automaattisesti uusimmissa teksteissä,
+arkistossa ja Sarkan omalla sivulla; etusivun ja esseen tunniste sekä
+sarjan edellinen/seuraava-linkit muodostetaan numerosta. Kirjoituksen
+voi edelleen liittää yhteen nykyisistä aihealueista `category`-kentällä.
+
 ## Uuden kirjan lisääminen Kirjahyllyyn
 
 1. Kopioi `BOOK_TEMPLATE.md` kansioon `src/kirjat/`.

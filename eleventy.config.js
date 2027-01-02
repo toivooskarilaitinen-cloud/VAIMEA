@@ -40,6 +40,34 @@ export default function (eleventyConfig) {
     });
   });
 
+  eleventyConfig.addFilter("storyTopic", (data) => {
+    return data.sarkaNumber
+      ? "SARKA / " + String(data.sarkaNumber).padStart(3, "0")
+      : data.category || "Kulttuuri";
+  });
+
+  eleventyConfig.addFilter("sarkaNavigation", (posts, currentUrl) => {
+    const index = posts.findIndex((post) => post.url === currentUrl);
+    if (index === -1) return {};
+    return { previous: posts[index - 1], next: posts[index + 1] };
+  });
+
+  eleventyConfig.addCollection("sarka", (collectionApi) => {
+    const posts = collectionApi
+      .getFilteredByTag("essee")
+      .concat(collectionApi.getFilteredByTag("kolumni"))
+      .filter((post) => post.data.sarkaNumber != null);
+    const numbers = new Set();
+    for (const post of posts) {
+      const n = post.data.sarkaNumber;
+      if (!Number.isInteger(n) || n < 1 || numbers.has(n)) {
+        throw new Error("Sarkan osanumeron on oltava yksilöllinen positiivinen kokonaisluku: " + post.inputPath);
+      }
+      numbers.add(n);
+    }
+    return posts.sort((a, b) => a.data.sarkaNumber - b.data.sarkaNumber);
+  });
+
   eleventyConfig.addFilter("recommendedPost", (posts, currentUrl, category) => {
     const current = posts.find((post) => post.url === currentUrl);
     if (!current) return null;

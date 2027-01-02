@@ -610,3 +610,43 @@ nav a[aria-current="page"] {
   width: max-content;
   color: var(--fg);
 }
+
+
+/* Sarka – oma sarja VAIMEAn sisällä */
+.nav-series {
+  border-left: 1px solid var(--line);
+  padding-left: 18px;
+}
+.series-section {
+  padding: 48px 0 64px;
+  border-bottom: 1px solid var(--line);
+}
+.series-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 32px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 22px 0;
+}
+.series-card h3 {
+  margin: 0;
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  font-weight: 400;
+}
+.series-card > span { text-align: right; color: var(--muted); }
+.series-empty { color: var(--muted); margin: 0 0 80px; }
+.sarka-navigation {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 20px;
+}
+.sarka-navigation a {
+  display: grid;
+  gap: 6px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.sarka-navigation .next-story__label { margin: 0; }
+@media (max-width: 760px) {
+  .nav-series { padding-left: 10px; }
+}

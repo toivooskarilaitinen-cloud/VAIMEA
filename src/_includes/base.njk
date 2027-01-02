@@ -20,7 +20,7 @@
   <title>{{ metaTitle | escape }}</title>
   <link rel="canonical" href="{{ canonicalUrl | escape }}">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=editorial-3">
+  <link rel="stylesheet" href="/assets/style.css?v=editorial-4">
   {% if visualAssets %}
   <link rel="stylesheet" href="{{ visualAssets }}essee.css">
   <script defer src="{{ visualAssets }}essee.js"></script>
@@ -103,6 +103,7 @@
           <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>[ etusivu ]</a>
           <a href="/manifesti/"{% if page.url == "/manifesti/" %} aria-current="page"{% endif %}>[ vaimea ]</a>
           <a href="/arkisto/"{% if page.url == "/arkisto/" %} aria-current="page"{% endif %}>[ arkisto ]</a>
+          <a class="nav-series" href="/sarka/"{% if page.url == "/sarka/" %} aria-current="page"{% endif %}>[ sarka ]</a>
         </nav>
       </div>
     </header>

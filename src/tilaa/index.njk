@@ -16,5 +16,43 @@ description: Saat sähköpostiisi ilmoituksen, kun VAIMEAssa ilmestyy uusi kirjo
     <input type="hidden" name="locale" value="en">
     <input type="hidden" name="html_type" value="simple">
     <p class="subscription-note">Tilaamalla hyväksyt sähköpostiosoitteesi käsittelyn julkaisuilmoituksia varten. Osoitteesi välitetään Brevo-palveluun. Vahvista tilaus sähköpostiisi saapuvasta linkistä. Voit perua tilauksen koska tahansa. <a href="/tietosuoja/#julkaisuilmoitukset">Tietosuoja</a>.</p>
+    <p id="subscription-status" class="subscription-note" role="status" aria-live="polite"></p>
+    <p id="subscription-fallback" class="subscription-note" hidden>Voit myös <a href="https://85faba39.sibforms.com/serve/MUIFAGWY74YLjf-rmsi9CzwDV_qp-o0y2R3JMC_1XVMY1W-jye_JwaPfcp3LqYbNAEvflwYl0V63vs71iuhhXrA01AgRZBLZlFeQg8snN-Lwrv6z6Zsx-Mt62QutqX15tX1FKWT2NhsWAhF1bHcoKOSeOMeZdU5va802g_5HoSzdISRIQnl_Ibv8H64mJF7c6lWdmdDK5rhoLi4_Wg==">tilata Brevon lomakkeella</a>.</p>
   </form>
+  <noscript>
+    <style>.subscription-form { display: none; }</style>
+    <p><a href="https://85faba39.sibforms.com/serve/MUIFAGWY74YLjf-rmsi9CzwDV_qp-o0y2R3JMC_1XVMY1W-jye_JwaPfcp3LqYbNAEvflwYl0V63vs71iuhhXrA01AgRZBLZlFeQg8snN-Lwrv6z6Zsx-Mt62QutqX15tX1FKWT2NhsWAhF1bHcoKOSeOMeZdU5va802g_5HoSzdISRIQnl_Ibv8H64mJF7c6lWdmdDK5rhoLi4_Wg==">Avaa tilauslomake →</a></p>
+  </noscript>
+  <script>
+    (() => {
+      const form = document.querySelector(".subscription-form");
+      const button = form.querySelector("button");
+      const status = document.getElementById("subscription-status");
+      const fallback = document.getElementById("subscription-fallback");
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (button.disabled) return;
+        button.disabled = true;
+        status.textContent = "Lähetetään…";
+        fallback.hidden = true;
+        try {
+          const response = await fetch(form.action, {
+            method: "POST",
+            body: new URLSearchParams(new FormData(form)),
+            credentials: "omit",
+            referrerPolicy: "no-referrer"
+          });
+          const result = await response.json();
+          if (!response.ok || !result.success) throw new Error("Subscription failed");
+          status.textContent = "Kiitos! Vahvista tilaus sähköpostiisi lähetetystä linkistä.";
+          form.reset();
+        } catch {
+          status.textContent = "Tilauksen vastaanottoa ei voitu varmistaa. Tarkista sähköpostisi ennen uuden yrityksen tekemistä.";
+          fallback.hidden = false;
+        } finally {
+          button.disabled = false;
+        }
+      });
+    })();
+  </script>
 </section>

@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="fi">
 <head>
+  {% if page.url == "/" %}<meta name="google-site-verification" content="F9TYHLSdK1rMQgHECRzOgFQ2UBJG8gYifYoTnpkSYLc">{% endif %}
   {% if title and title != site.name %}
     {% set metaTitle = title ~ " — " ~ site.name %}
   {% else %}

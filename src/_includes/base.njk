@@ -26,7 +26,7 @@
   <title>{{ metaTitle | escape }}</title>
   <link rel="canonical" href="{{ canonicalUrl | escape }}">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css?v=editorial-4">
+  <link rel="stylesheet" href="/assets/style.css?v=editorial-5">
   {% if visualAssets %}
   <link rel="stylesheet" href="{{ visualAssets }}essee.css">
   <script defer src="{{ visualAssets }}essee.js"></script>
@@ -120,7 +120,7 @@
     </main>
 
     <footer class="site-footer">
-      <span>VAIMEA &nbsp; <a href="/feed.xml">[ rss ]</a> &nbsp; <a href="/tietosuoja/">[ tietosuoja ]</a> &nbsp; <button class="footer-link" type="button" data-analytics-settings>[ analytiikka ]</button> &nbsp; <a href="/tekoaly/"{% if page.url == "/tekoaly/" %} aria-current="page"{% endif %}>[ tekoäly ]</a></span>
+      <span>VAIMEA &nbsp; <a href="/tilaa/"{% if page.url == "/tilaa/" %} aria-current="page"{% endif %}>[ tilaa ]</a> &nbsp; <a href="/feed.xml">[ rss ]</a> &nbsp; <a href="/tietosuoja/">[ tietosuoja ]</a> &nbsp; <button class="footer-link" type="button" data-analytics-settings>[ analytiikka ]</button> &nbsp; <a href="/tekoaly/"{% if page.url == "/tekoaly/" %} aria-current="page"{% endif %}>[ tekoäly ]</a></span>
       <div class="site-footer__end">
         <span>tapa nähdä maailma</span>
         <div class="site-footer__social">

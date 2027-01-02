@@ -650,3 +650,39 @@ nav a[aria-current="page"] {
 @media (max-width: 760px) {
   .nav-series { padding-left: 10px; }
 }
+
+/* Julkaisuilmoitukset: paikallinen lomake ilman ulkoista JavaScriptiä. */
+.subscription { max-width: 720px; }
+.subscription-form { margin-top: 40px; }
+.subscription-form label { display: block; margin-bottom: 8px; color: var(--muted); font-size: .85rem; }
+.subscription-form__row { display: flex; gap: 12px; }
+.subscription-form input[type="email"] {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  padding: 14px;
+}
+.subscription-form button {
+  border: 1px solid var(--fg);
+  border-radius: 0;
+  background: var(--fg);
+  color: var(--bg);
+  font: inherit;
+  font-weight: 700;
+  padding: 14px 22px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.subscription-form button:hover { background: var(--bg); color: var(--fg); }
+.subscription .subscription-note { color: var(--muted); font-size: .85rem; line-height: 1.65; }
+.subscription-note a { color: var(--fg); text-decoration: underline; text-underline-offset: .15em; }
+.subscription-story-link { display: block; width: fit-content; }
+@media (max-width: 480px) {
+  .subscription-form__row { flex-direction: column; }
+  .subscription-form button { min-height: 48px; }
+}

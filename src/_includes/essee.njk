@@ -42,5 +42,6 @@ contentType: article
     </section>
     {% endif %}
     {% if not sarkaNumber %}<a class="all-stories" href="/arkisto/">Kaikki tekstit →</a>{% endif %}
+    {% if not unlistedPreview and not eleventyExcludeFromCollections %}<a class="all-stories subscription-story-link" href="/tilaa/">Tilaa julkaisuilmoitukset →</a>{% endif %}
   </footer>
 </article>

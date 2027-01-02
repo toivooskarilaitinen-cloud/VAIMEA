@@ -1,7 +1,9 @@
 import { HtmlBasePlugin } from "@11ty/eleventy";
+import { configureSocialCards } from "./scripts/social-cards.mjs";
 
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
+  configureSocialCards(eleventyConfig);
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
 
   eleventyConfig.addFilter("dateFi", (date) => {

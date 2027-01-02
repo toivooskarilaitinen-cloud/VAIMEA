@@ -9,7 +9,12 @@
   {% set metaDescription = description or site.description %}
   {% set rawCanonicalUrl = canonical or (site.url ~ page.url) %}
   {% set canonicalUrl = rawCanonicalUrl | urlEncode %}
-  {% set socialImageUrl = site.url ~ (socialImage or site.socialImage) %}
+  {% set generatedSocialImage = null %}
+  {% if contentType == "article" and not unlistedPreview and not eleventyExcludeFromCollections and not socialImage %}
+    {% set generatedSocialImage = page.url | articleSocialCard(title, category, genre, sarkaNumber, socialCardPhoto, content) %}
+  {% endif %}
+  {% set socialImageUrl = site.url ~ (socialImage or generatedSocialImage or site.socialImage) %}
+  {% set socialAlt = socialImageAlt or (title ~ " — " ~ site.name if generatedSocialImage else "VAIMEA — tapa nähdä maailma") %}
   <meta charset="utf-8">
   {% if unlistedPreview %}<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">{% endif %}
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -36,13 +41,14 @@
   <meta property="og:image" content="{{ socialImageUrl | escape }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="VAIMEA — tapa nähdä maailma">
+  <meta property="og:image:alt" content="{{ socialAlt | escape }}">
   {% if contentType == "article" %}<meta property="article:published_time" content="{{ page.date | dateIso }}">{% endif %}
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ metaTitle | escape }}">
   <meta name="twitter:description" content="{{ metaDescription | escape }}">
   <meta name="twitter:image" content="{{ socialImageUrl | escape }}">
+  <meta name="twitter:image:alt" content="{{ socialAlt | escape }}">
 
   <script type="application/ld+json">
   {

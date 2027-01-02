@@ -21,6 +21,28 @@ description: "Lyhyt kuvaus."
 
 Siinä kaikki.
 
+### Esseen jakokuva
+
+Jokaiselle julkaistulle esseelle ja kolumnille syntyy automaattisesti oma
+1200 × 630 pikselin PNG-jakokuva käyttäen otsikkoa, aihetta ja VAIMEAn IBM Plex
+Sans -typografiaa. Kuva liitetään Open Graph-, X- ja artikkelin metatietoihin
+rakennusvaiheessa. Muuta sivua tai tekstiä ei tarvitse muokata.
+
+Jos esseessä on paikallinen valokuva, ensimmäinen julkaistu kuva otetaan
+automaattisesti mukaan. Halutun kuvan voi myös valita lisäämällä front
+matteriin seuraavat kentät (vain julkaistut omat kuvat):
+
+```yaml
+socialCardPhoto: "/assets/oman-esseen-kuvat/kuva.webp"
+socialImageAlt: "Esseen otsikko — VAIMEA. Kuvaile valokuvaa lyhyesti."
+```
+
+Kuva sovitetaan kokonaisena mustavalkoiseen jakokuvan sommitteluun. Erillinen
+valmis `socialImage` säilyttää etusijan, jos halutaan käsin tehty jakokuva.
+Esikatselu- tai muille sivuille ei luoda artikkelien jakokuvia automaattisesti.
+Generoidut kuvat tallentuvat `_site/assets/social/`-kansioon, eikä niitä tarvitse
+lisätä Git-repositorioon.
+
 ## Sarkan uuden osan lisääminen
 
 Lisää tavallisen esseen front matteriin `sarkaNumber: 1` (seuraavissa osissa 2, 3 jne.).

@@ -1,0 +1,13 @@
+html{overflow-x:clip}
+.essay-body h2{font-size:inherit;line-height:inherit;font-weight:400;margin:3.5em 0 1.3em}
+.essay-body p{margin:0 0 1.4em}
+.essay-body figure{height:115vh;height:115svh;clip-path:inset(0);margin:clamp(3rem,10vh,8rem) calc(50% - var(--half-screen,50vw));background:#050505}
+.essay-body figure>div{position:fixed;inset:0;display:grid;place-items:center}
+.essay-body figure img{position:absolute;width:100%;height:100%;object-fit:cover}
+.lahto img{object-position:30% 31%;max-height:144vw;max-width:195vh}
+.paluu img{object-position:61% 92%;max-height:155vw;max-width:96vh}
+@media(prefers-reduced-motion:reduce){
+.essay-body figure{height:auto;clip-path:none}
+.essay-body figure>div{position:relative}
+.essay-body figure img{position:static;height:auto;max-height:100svh;object-fit:contain}
+}
